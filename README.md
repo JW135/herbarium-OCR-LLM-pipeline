@@ -9,7 +9,7 @@ The pipeline integrates **PaddleOCR** for optical character recognition and the 
 It is designed to standardize herbarium label information into 16 Darwin Core–compliant fields.
 
 ## ⚙️ Contents
-- `scripts/`: modular Python scripts for OCR text recognition, metadata extraction, and incremental saving to an Excel file
+- `scripts/`: modular Python scripts for OCR text recognition, confidence-based tiering, structured metadata extraction, and incremental result storage
 - `docs/`: workflow diagrams, sample outputs (no restricted images), and method documentation  
 - `data/`: pipeline output, bechmark output, and evaluation comparision result 
 
