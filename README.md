@@ -4,7 +4,7 @@ This repository contains the core workflow used in the paper:
 **"Automatic Recognition of Plant Specimen Labels Using OCR and Large Language Models"**  
 (submitted to *Applications in Plant Sciences*, 2025).
 
-## 🧠 Overview
+## 🔍 Overview
 The pipeline integrates **PaddleOCR** for optical character recognition and the **DeepSeek large language model** for structured text parsing and field-level metadata extraction.  
 It is designed to standardize herbarium label information into 16 Darwin Core–compliant fields.
 
