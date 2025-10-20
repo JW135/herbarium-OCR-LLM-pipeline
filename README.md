@@ -15,7 +15,7 @@ It is designed to standardize herbarium label information into 16 Darwin Core–
 
 ## 🚀 Usage
 ```bash
-git clone https://github.com/yourname/herbarium-OCR-LLM-pipeline.git
+git clone https://github.com/JW135/herbarium-OCR-LLM-pipeline.git
 cd herbarium-OCR-LLM-pipeline
 pip install -r requirements.txt
 python scripts/main_pipeline.py --input your_data/ --output results/
