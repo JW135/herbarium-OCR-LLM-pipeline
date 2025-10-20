@@ -1,4 +1,4 @@
-# OCR-LLM-Herbarium
+# Herbarium OCR + LLM Pipeline
 
 This repository contains the core workflow used in the paper:
 **"Automatic Recognition of Plant Specimen Labels Using OCR and Large Language Models"**  
@@ -15,7 +15,7 @@ It is designed to standardize herbarium label information into 16 Darwin Core–
 
 ## 🚀 Usage
 ```bash
-git clone https://github.com/yourname/OCR-LLM-Herbarium.git
-cd OCR-LLM-Herbarium
+git clone https://github.com/yourname/herbarium-OCR-LLM-pipeline.git
+cd herbarium-OCR-LLM-pipeline
 pip install -r requirements.txt
 python scripts/main_pipeline.py --input your_data/ --output results/
