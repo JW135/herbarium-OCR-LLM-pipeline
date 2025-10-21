@@ -1,7 +1,7 @@
 # Herbarium OCR + LLM Pipeline
 
 This repository contains the core workflow used in the paper:
-**"Automatic Recognition of Plant Specimen Labels Using OCR and Large Language Models"**  
+**"Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models"**  
 (submitted to *Applications in Plant Sciences*, 2025).
 
 ## 🔍 Overview
