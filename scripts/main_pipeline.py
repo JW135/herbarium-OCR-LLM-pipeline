@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-
 """
 Minimal pipeline for automated plant specimen label processing
 ----------------------------------------------------
@@ -17,7 +16,6 @@ Core methodological components:
 Note: Dataset path, API key, and full prompt design are simplified placeholders.
 License: MIT License (code) | CC BY 4.0 (documentation and figures)
 """
-
 
 import os
 import re
@@ -107,7 +105,6 @@ def batch_process(input_dir, output_excel, api_key):
     images = [os.path.join(input_dir, f)
               for f in os.listdir(input_dir)
               if f.lower().endswith(exts)]
-
 
     processed_images = set()
     if os.path.exists(output_excel):
