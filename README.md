@@ -11,7 +11,7 @@ It is designed to standardize herbarium label information into 16 Darwin Core–
 ## ⚙️ Contents
 - `scripts/`: modular Python scripts for OCR text recognition, confidence-based tiering, structured metadata extraction, and incremental result storage
 - `docs/`: workflow diagrams, method documentation, and description of field mapping
-- `data/`: sample outputs (no restricted images), evaluation comparision results, and sampe labels used to represent text heterogeneity and parsing challenges
+- `data/`: sample outputs, evaluation comparision results, and sampe labels used to represent text heterogeneity and parsing challenges
 
 ## 🚀 Usage
 ```bash
