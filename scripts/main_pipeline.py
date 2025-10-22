@@ -154,7 +154,6 @@ if __name__ == "__main__":
     API_KEY = "YOUR_API_KEY"
     INPUT_DIR = "./specimen_images"
     OUTPUT_FILE = "ocr_llm_results.xlsx"
-
     os.makedirs(INPUT_DIR, exist_ok=True)
     batch_process(INPUT_DIR, OUTPUT_FILE, API_KEY)
 
