@@ -15,9 +15,9 @@ The pipeline integrates two key components:
 - **Metadata Extraction (DeepSeek LLM)**: Parses concatenated OCR output using domain-specific prompt engineering, returning standardized JSON-structured metadata.
 
 A confidence-based quality tiering system categorizes recognition results as:
-- Excellent (≥ 0.95)
-- Good (0.90–0.95)
-- Needs Review (< 0.90)
+- **Excellent** (≥ 0.95)
+- **Good** (0.90–0.95)
+- **Needs Review** (< 0.90)
 
 ### 3. Processing Stages
 (1) Batch Processing with Checkpointing: Enables fault-tolerant processing of image directories with automatic resumption capability.\
@@ -27,11 +27,12 @@ A confidence-based quality tiering system categorizes recognition results as:
 (5) Performance Monitoring and Evaluation: Tracks processing times, confidence metrics, and field-level accuracy (scored 1/0.5/0).
 
 ### 4. Reproducibility
-The accompanying demonstration code (main_pipeline.py) replicates the core OCR-LLM integration workflow. To comply with data agreements, proprietary datasets and detailed prompt templates are omitted while maintaining methodological transparency.
+The accompanying demonstration code (main_pipeline.py) replicates the core OCR-LLM integration workflow. To comply with data agreements, proprietary datasets and detailed prompt templates are omitted while maintaining methodological transparency.  
 
 ### 5. Licensing
 Code: MIT License\
 Documentation: CC BY 4.0
+
 
 
 
