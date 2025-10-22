@@ -1,5 +1,6 @@
 ## Methodology Summary
 **Title**: Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models
+
 **Authors**: Wen, J. (2025)
 **Journal**: _Applications in Plant Sciences_ (submitted)
 
@@ -28,3 +29,4 @@ The accompanying demonstration code (main_pipeline.py) replicates the core OCR-L
 ### 5. Licensing
 Code: MIT License
 Documentation: CC BY 4.0
+
