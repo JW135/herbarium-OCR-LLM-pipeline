@@ -10,14 +10,13 @@ This study presents an integrated pipeline for automatic extraction of structure
 
 ### 2. Workflow Overview
 The pipeline integrates two key components:
-•	Text Recognition (PaddleOCR): Detects and recognizes text lines from specimen images, generating both textual content and confidence scores for each line.
-
-•	Metadata Extraction (DeepSeek LLM): Parses concatenated OCR output using domain-specific prompt engineering, returning standardized JSON-structured metadata.
+- **Text Recognition (PaddleOCR)**: Detects and recognizes text lines from specimen images, generating both textual content and confidence scores for each line.
+- **Metadata Extraction (DeepSeek LLM)**: Parses concatenated OCR output using domain-specific prompt engineering, returning standardized JSON-structured metadata.
 
 A confidence-based quality tiering system categorizes recognition results as:
-•	Excellent (≥ 0.95)
-•	Good (0.90–0.95)
-•	Needs Review (< 0.90)
+- Excellent (≥ 0.95)
+- Good (0.90–0.95)
+- Needs Review (< 0.90)
 
 ### 3. Processing Stages
 (1) Batch Processing with Checkpointing: Enables fault-tolerant processing of image directories with automatic resumption capability.
@@ -31,8 +30,8 @@ The accompanying demonstration code (main_pipeline.py) replicates the core OCR-L
 
 ### 5. Licensing
 Code: MIT License
-
 Documentation: CC BY 4.0
+
 
 
 
