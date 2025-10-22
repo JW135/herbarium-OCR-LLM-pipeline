@@ -1,0 +1,16 @@
+# Core OCR and LLM pipeline dependencies
+paddleocr>=2.7.0
+paddlepaddle>=2.6.0
+
+# Data handling and numerical operations
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.2
+
+# HTTP requests for DeepSeek API
+requests>=2.31.0
+
+# Optional but recommended for stability and formatting
+tqdm>=4.66.0         # progress bar (optional)
+regex>=2023.8.8      # robust regex parsing
+
