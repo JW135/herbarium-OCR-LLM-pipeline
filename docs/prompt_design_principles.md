@@ -10,7 +10,7 @@ Specimen labels exhibit significant lexical variation for identical metadata fie
 
 ### 2. Field Segmentation
 
-Composite or conjoined fields (e.g., "采集人/采集号" - collector/collection number) are systematically decomposed into discrete schema elements. This segmentation prevents value conflation and enables accurate field-level accuracy assessment, which is essential for evaluating extraction performance.
+Composite or conjoined fields (e.g., "采集人/采集号" - recordedBy/recordNumber) are systematically decomposed into discrete schema elements. This segmentation prevents value conflation and enables accurate field-level accuracy assessment, which is essential for evaluating extraction performance.
 
 ### 3. Temporal Format Standardization
 
@@ -52,3 +52,4 @@ These principles provide a reusable framework for:
 If you use these principles in your research, please cite:
 
 Wen, J. (2025). Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models. _Plant Methods_ (submitted).
+
