@@ -29,7 +29,7 @@ Spatial and measurement fields employ varied representations across specimens. O
 The LLM leverages its reasoning capability to interpret implicit relationships when explicit field labels are absent. This enables accurate parsing of:
 
 -  Multi-line field descriptions (e.g., locality spanning several lines)
--  Implicit metadata relationships (e.g., coordinates associated without "Longitude"/"Latitude" labels)
+-  Implicit metadata relationships (e.g., scientificName associated without "学名"/"S.N." labels)
 -  Nested information within free-text remarks
 
 ### 6. Integration and Output Formatting
@@ -52,6 +52,7 @@ These principles provide a reusable framework for:
 If you use these principles in your research, please cite:
 
 Wen, J. (2025). Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models. _Plant Methods_ (submitted).
+
 
 
 
