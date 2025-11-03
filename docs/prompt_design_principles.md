@@ -47,12 +47,13 @@ All LLM responses are constrained to strict JSON output with no explanatory text
 
 These prompt design principles provide a reusable framework for:
 
--  Academic research in biodiversity informatics;
--  Cross-institutional specimen digitization initiatives;
--  Adaptation to other natural history collections and languages.
+-  Academic research in **biodiversity informatics**;
+-  Cross-institutional **specimen digitization** initiatives;
+-  Adaptation to other **natural history collections** and languages.
 
 ## Citation
 If you apply these principles in your research, please cite:
 
 > Wen, J. (2025). Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models. _Plant Methods_ (submitted).
+
 
