@@ -14,7 +14,7 @@ Composite or conjoined fields (e.g., "采集人/采集号" - recordedBy/recordNu
 
 ### 3. Temporal Format Standardization
 
-All date expressions are normalized to ISO 8601 format (`YYYY-MM-DD`), regardless of the original representation (e.g., "1982年08月24日", "8/10/2008", "2005.11.10"). This unification facilitates temporal querying, sorting, and integration with biodiversity databases.
+All date expressions are normalized to ISO format (`YYYY-MM-DD`), regardless of the original representation (e.g., "1982年08月24日", "8/10/2008", "2005.11.10"). This unification facilitates temporal querying, sorting, and integration with biodiversity databases.
 
 ### 4. Unit and Symbol Unification
 
@@ -52,4 +52,5 @@ These principles provide a reusable framework for:
 If you use these principles in your research, please cite:
 
 Wen, J. (2025). Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models. _Plant Methods_ (submitted).
+
 
