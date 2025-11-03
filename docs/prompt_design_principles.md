@@ -2,9 +2,8 @@
 
 This document outlines the core principles for designing domain-specific prompts used with the DeepSeek large language model (LLM) to extract structured metadata from Chinese plant specimen labels. These principles form the methodological foundation for the OCR-LLM integration described in our manuscript.
 
-> _Note: In compliance with the data license terms of the Chinese Virtual Herbarium (CVH) under the **CC BY-NC-ND 4.0 license**, the original specimen label images are not redistributed.
-> To protect intellectual property integrity, the complete prompt templates are also withheld.
-This document provides the **conceptual framework and normalization strategies** that ensure robust parsing across heterogeneous label formats while maintaining research transparency and reproducibility_.
+> _Note: In compliance with the data license terms of the Chinese Virtual Herbarium (CVH) under the **CC BY-NC-ND 4.0 license**, the original specimen label images are not redistributed. To protect intellectual property integrity, the complete prompt templates are also withheld.   
+> This document provides the **conceptual framework and normalization strategies** that ensure robust parsing across heterogeneous label formats while maintaining research transparency and reproducibility_.
 
 ### 1. Field Alias Normalization
 
@@ -55,5 +54,6 @@ These prompt design principles provide a reusable framework for:
 If you apply these principles in your research, please cite:
 
 > Wen, J. (2025). Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models. _Plant Methods_ (submitted).
+
 
 
