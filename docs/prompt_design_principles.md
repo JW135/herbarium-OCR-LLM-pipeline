@@ -21,7 +21,7 @@ All date expressions are normalized to ISO format (`YYYY-MM-DD`), regardless of 
 Spatial and measurement fields employ varied representations across specimens. Our prompts enforce consistent symbolic representation:
 
 -  Geographic coordinates standardized to degrees (°), minutes (′), and seconds (″)
--  Chinese dun hao ("、") mandated for list separation (e.g., collector names)
+-  Chinese dun hao ("、") mandated for list separation (e.g., recordedBy)
 -  Alternative delimiters (semicolons, slashes) converted to standardized formats
 
 ### 5. Contextual Association and Reasoning
@@ -52,5 +52,6 @@ These principles provide a reusable framework for:
 If you use these principles in your research, please cite:
 
 Wen, J. (2025). Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models. _Plant Methods_ (submitted).
+
 
 
