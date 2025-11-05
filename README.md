@@ -2,7 +2,7 @@
 
 This repository contains the core workflow used in the paper:
 **"Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models"**  
-(submitted to *Plant Methods*, 2025).
+(submitted to *Biodiversity Data Journal*, 2025).
 
 ## 🔍 Overview
 The pipeline integrates **PaddleOCR** for optical character recognition and the **DeepSeek large language model** for structured text parsing and field-level metadata extraction.  
