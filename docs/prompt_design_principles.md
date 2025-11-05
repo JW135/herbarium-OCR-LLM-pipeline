@@ -53,7 +53,5 @@ These prompt design principles provide a reusable framework for:
 ## Citation
 If you apply these principles in your research, please cite:
 
-> Wen, J. (2025). Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models. _Plant Methods_ (submitted).
-
-
+> Wen, J. (2025). Automated Information Extraction from Plant Specimen Labels Using OCR and Large Language Models. _Biodiversity Data Journal_ (submitted).
 
