@@ -3,7 +3,7 @@
 
 **Authors**: Wen, J. (2025)
 
-**Journal**: _Plant Methods_ (submitted)
+**Journal**: _Biodiversity Data Journal_ (submitted)
 
 
 ### 1. Objective
@@ -32,6 +32,7 @@ The accompanying demonstration code (main_pipeline.py) replicates the core OCR-L
 ### 5. Licensing
 Code: MIT License\
 Documentation: CC BY 4.0
+
 
 
 
